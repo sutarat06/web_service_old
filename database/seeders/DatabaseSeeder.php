@@ -14,6 +14,13 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // User::factory(10)->create();
+        // ไว้สำหรับเรียก seeder อื่นๆ ที่เราสร้างขึ้นมา
+        $this->call(GroupSeeder::class);
+        $this->call(SubjectSeeder::class);
+
+        //ใช้สำหรับเรียก model Student ที่อ้างอิงไป factory 
+        \App\Models\Student::factory(100)->create();
+
 
         User::factory()->create([
             'name' => 'Test User',

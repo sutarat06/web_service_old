@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('first_name', length: 50);
             $table->string('last_name', length: 50);
-            
+            $table->foreignId('group_id')->nullable();
             $table->timestamps();
         });
     }
