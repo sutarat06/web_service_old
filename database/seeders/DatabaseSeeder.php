@@ -20,6 +20,9 @@ class DatabaseSeeder extends Seeder
 
         //ใช้สำหรับเรียก model Student ที่อ้างอิงไป factory 
         \App\Models\Student::factory(100)->create();
+        \App\Models\Teacher::factory(100)->create();
+        \App\Models\SubjectTeacher::factory(100)->create();
+        \App\Models\User::factory(1)->create();
 
 
         User::factory()->create([

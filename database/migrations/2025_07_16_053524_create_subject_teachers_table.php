@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('subject_teachers', function (Blueprint $table) {
             $table->id();
-             $table->foreignId('teacher_id')->nullable();
+            $table->foreignId('teacher_id')->nullable();
              $table->foreignId('group_id')->nullable();
             $table->timestamps();
             
