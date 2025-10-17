@@ -5,7 +5,7 @@ namespace Database\Factories;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
- * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Teacher>
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Student>
  */
 class TeacherFactory extends Factory
 {
@@ -17,11 +17,11 @@ class TeacherFactory extends Factory
     public function definition(): array
     {
         return [
-            
             'first_name' => $this->faker->firstName(),
             'last_name' => $this->faker->lastName(),
             'created_at' => now(),
-            'updated_at' => now()
+            'updated_at' => now(),
+            // Additional fields can be added here as needed
         ];
     }
 }

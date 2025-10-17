@@ -17,12 +17,12 @@ class StudentFactory extends Factory
     public function definition(): array
     {
         return [
-
             'first_name' => $this->faker->firstName(),
             'last_name' => $this->faker->lastName(),
             'group_id' => $this->faker->numberBetween(1, 3),
             'created_at' => now(),
-            'updated_at' => now()
+            'updated_at' => now(),
+            // Additional fields can be added here as needed
         ];
     }
 }

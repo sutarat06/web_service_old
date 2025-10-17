@@ -1,0 +1,60 @@
+     body {
+            background: #18191a;
+            color: #e4e6eb;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .table-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 24px;
+            background: #242526;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+            border: 2px solid #3a3b3c;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #f8f5ec; /* สีไข่อ่อน */
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        thead tr {
+            background: #444950;
+            color: #fff;
+        }
+        th, td {
+            padding: 14px 12px;
+            text-align: left;
+        }
+        th {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        tbody tr {
+            background: #f8f5ec; /* สีไข่อ่อน */
+            color: #18191a;
+            transition: background 0.2s;
+        }
+        tbody tr:nth-child(even) {
+            background: #e4e6eb; /* สีเทาอ่อน */
+        }
+        tbody tr:hover {
+            background: #d1d1d1;
+        }
+        td {
+            border-bottom: 1px solid #d1d1d1;
+        }
+        .table-title {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 18px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 600px) {
+            .table-container { padding: 8px; }
+            th, td { padding: 8px 4px; font-size: 0.95rem; }
+        }

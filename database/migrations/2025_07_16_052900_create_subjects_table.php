@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('subjects', function (Blueprint $table) {
             $table->id();
-            $table->string('title', length: 100);
+            $table->string('title', length: 50);
             $table->timestamps();
         });
     }

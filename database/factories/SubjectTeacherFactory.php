@@ -17,9 +17,9 @@ class SubjectTeacherFactory extends Factory
     public function definition(): array
     {
         return [
-
-            'teacher_id' => $this->faker->numberBetween(1, 100),
+            'subject_id' => $this->faker->numberBetween(1, 4),
             'group_id' => $this->faker->numberBetween(1, 3),
+            'teacher_id' => $this->faker->numberBetween(1, 100),
             'created_at' => now(),
             'updated_at' => now()
         ];

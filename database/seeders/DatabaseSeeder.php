@@ -22,7 +22,7 @@ class DatabaseSeeder extends Seeder
         \App\Models\Student::factory(100)->create();
         \App\Models\Teacher::factory(100)->create();
         \App\Models\SubjectTeacher::factory(100)->create();
-        \App\Models\User::factory(1)->create();
+        // \App\Models\User::factory(1)->create();
 
 
         User::factory()->create([
